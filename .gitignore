@@ -1,0 +1,6 @@
+target/
+*.class
+*.log
+.idea/
+.vscode/
+*.imlgit rm -r --cached target
